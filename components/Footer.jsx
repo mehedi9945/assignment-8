@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="footer p-10 bg-base-200 text-base-content border-t border-base-300 mt-auto">
+    <footer className="footer p-10 bg-base-400 text-base-content border-t border-base-300 mt-auto grid grid-cols-1 md:grid-cols-4 gap-10">
       <aside>
         <div className="flex items-center gap-2 text-primary mb-2">
           <BookOpen size={32} />

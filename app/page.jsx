@@ -21,7 +21,7 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Banner Section */}
       <section className="hero h-[600px] relative overflow-hidden" style={{backgroundImage: 'url(https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&q=80&w=1920)'}}>
-        <div className="hero-overlay bg-base-300 bg-opacity-70"></div>
+        <div className="hero-overlay bg-base-400 bg-opacity-70"></div>
         <div className="hero-content text-center text-neutral-content z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
