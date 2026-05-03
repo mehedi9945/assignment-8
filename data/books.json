@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "title": "The Quantum Age",
+    "author": "Dr. Sarah Lin",
+    "description": "An exploration of quantum computing and its potential to revolutionize technology and society.",
+    "category": "Tech",
+    "available_quantity": 5,
+    "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "2",
+    "title": "Echoes of the Past",
+    "author": "Marcus Thorne",
+    "description": "A compelling story about a detective solving a century-old mystery in a forgotten town.",
+    "category": "Story",
+    "available_quantity": 12,
+    "image_url": "https://images.unsplash.com/photo-1474932430478-367d16b99031?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "3",
+    "title": "Beyond the Cosmos",
+    "author": "Aisha Patel",
+    "description": "A deep dive into astrophysics, dark matter, and the ongoing search for extraterrestrial life.",
+    "category": "Science",
+    "available_quantity": 3,
+    "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "4",
+    "title": "Code Complete",
+    "author": "Steve McConnell",
+    "description": "A practical handbook of software construction and essential guide for developers.",
+    "category": "Tech",
+    "available_quantity": 8,
+    "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "5",
+    "title": "The Last Kingdom",
+    "author": "Bernard Cornwell",
+    "description": "An epic historical tale of warfare, loyalty, and the forging of a nation.",
+    "category": "Story",
+    "available_quantity": 15,
+    "image_url": "https://images.unsplash.com/photo-1594158498808-16e6d1ebcdce?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "6",
+    "title": "Neuroplasticity",
+    "author": "Moheb Costandi",
+    "description": "Understanding how the brain changes itself throughout life and learning.",
+    "category": "Science",
+    "available_quantity": 4,
+    "image_url": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "7",
+    "title": "Clean Architecture",
+    "author": "Robert C. Martin",
+    "description": "A Craftsman's Guide to Software Structure and Design.",
+    "category": "Tech",
+    "available_quantity": 6,
+    "image_url": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "8",
+    "title": "Midnight Library",
+    "author": "Matt Haig",
+    "description": "Between life and death there is a library, and within that library, the shelves go on forever.",
+    "category": "Story",
+    "available_quantity": 0,
+    "image_url": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "9",
+    "title": "Brief Answers to the Big Questions",
+    "author": "Stephen Hawking",
+    "description": "The world-famous cosmologist and author leaves us with his final thoughts on the universe's biggest questions.",
+    "category": "Science",
+    "available_quantity": 10,
+    "image_url": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "10",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "description": "The Big Ideas Behind Reliable, Scalable, and Maintainable Systems.",
+    "category": "Tech",
+    "available_quantity": 7,
+    "image_url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "11",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "description": "A magical fable about learning to listen to your heart and pursuing your dreams.",
+    "category": "Story",
+    "available_quantity": 20,
+    "image_url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=400"
+  },
+  {
+    "id": "12",
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "description": "An intimate history of the human genome and its profound influence on our lives.",
+    "category": "Science",
+    "available_quantity": 2,
+    "image_url": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=400"
+  }
+]
